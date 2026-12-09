@@ -856,8 +856,16 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
 
           <article class="project-card">
             <h4>Archphysio Application (Refactored)</h4>
-            <p>Enhanced clinic application with an external interface and a rule-based AI assistant for bookings and referrals.</p>
+            <p>A refactored version of my Physio App with a web chat interface and an AI customer-support assistant that lets patients manage their physiotherapy appointments in plain English, 24/7.</p>
+            <img class="project-media" src="images/archphysio-diagram.svg" alt="Diagram of how the Archphysio AI booking assistant works" loading="lazy" onclick="openMedia(this.src, this.alt)" />
+            <ul>
+              <li>Built with Java, Spring Boot and LangChain4j on GPT-4 Turbo, with a React/TypeScript chat interface (Vaadin Hilla) that streams replies in real time.</li>
+              <li>Uses function calling so the assistant can look up, reschedule and cancel bookings, after verifying the booking number and patient name.</li>
+              <li>Uses retrieval-augmented generation (RAG) over the clinic's terms of service, so answers about fees, changes and refunds follow real policy.</li>
+              <li>Enforces the 24-hour change and 48-hour cancellation rules in code, and asks for patient consent before any charge, so the AI cannot break policy.</li>
+            </ul>
             <div class="project-links">
+              <a href="#" onclick="openMedia('images/archphysio-diagram.svg', 'Diagram of how the Archphysio AI booking assistant works'); return false;">Preview</a>
               <a href="https://github.com/Emmanuelarchie/rulechatbot" target="_blank" rel="noopener">Code</a>
             </div>
           </article>
