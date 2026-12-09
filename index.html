@@ -847,8 +847,14 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
         <div class="projects-grid">
           <article class="project-card">
             <h4>Physio App</h4>
-            <p>Java CLI application for clinic workflows, supporting actions such as patient addition, appointment booking and cancellation.</p>
+            <p>A Java command-line application that manages a physiotherapy clinic's patients, physiotherapists and appointments.</p>
             <img class="project-media" src="images/PortfolioProject1.png" alt="Physio App screenshot" loading="lazy" onclick="openMedia(this.src, this.alt)" />
+            <ul>
+              <li>Object-oriented design in Java (Maven), with Patient, Physiotherapist, Appointment, Timetable and Clinic classes.</li>
+              <li>Lets staff add patients and book appointments either with a named physiotherapist or by area of expertise.</li>
+              <li>Handles cancellations and attended appointments, validating names, dates and times as they are entered.</li>
+              <li>Generates an appointment report for the clinic.</li>
+            </ul>
             <div class="project-links">
               <a href="https://github.com/Emmanuelarchie/PhysioClinic" target="_blank" rel="noopener">Code</a>
             </div>
@@ -872,13 +878,19 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
 
           <article class="project-card">
             <h4>Detecting Toxicity in Text Emailing System</h4>
-            <p>Transformer-based toxicity detection project using BERT and DistilRoBERTa with rebalancing, augmentation, and cross-validation.</p>
+            <p>A transformer-based system that flags toxic language in messages, built for email and messaging platforms.</p>
             <img class="project-media"
      src="images/toxicity-poster.jpg"
      alt="Detecting toxicity in text: project poster"
      loading="lazy"
      onclick="openMedia(this.src, this.alt)" />
 
+<ul>
+  <li>Fine-tuned BERT and DistilRoBERTa with Hugging Face Transformers, reaching an F1-score of 0.984 on toxic messages with BERT.</li>
+  <li>Tackled a heavily imbalanced dataset (144k non-toxic vs 15k toxic comments) by paraphrasing toxic examples with a T5 model and downsampling the rest.</li>
+  <li>Evaluated with stratified 5-fold cross-validation, using F1, precision, recall and confusion matrices.</li>
+  <li>Compared results with a pretrained RoBERTa toxicity classifier and weighed accuracy against computing cost for real-world use.</li>
+</ul>
 <div class="project-links">
   <a href="#" onclick="openMedia('images/toxicity-poster.jpg', 'Detecting toxicity in text: project poster'); return false;">Preview</a>
   <a href="https://github.com/Emmanuelarchie/Detecting-Toxicity-in-Text-emailing-systems-" target="_blank" rel="noopener">Code</a>
@@ -887,13 +899,19 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
 
           <article class="project-card">
             <h4>Housing Price Correlation Research</h4>
-            <p>Team research project exploring the relationship between house price and area in the United States using R.</p>
+            <p>A team statistics project testing whether a house's size is linked to its price.</p>
            <img class="project-media"
      src="images/housingimage01.jpeg"
      alt="Housing price analysis chart"
      loading="lazy"
      onclick="openMedia(this.src, this.alt)" />
 
+<ul>
+  <li>Analysed a dataset of 545 houses in R, using ggplot2 for histograms and scatter plots.</li>
+  <li>Ran Shapiro–Wilk tests, which showed price and area are not normally distributed, so used Spearman's rank correlation.</li>
+  <li>Found a significant positive correlation (about 0.6, p &lt; 0.05): bigger houses tend to cost more.</li>
+  <li>Worked as a team with a project plan, Trello board and shared Git repository, and co-wrote the final report.</li>
+</ul>
 <div class="project-links">
   <a href="#" onclick="openMedia('images/housingimage01.jpeg', 'Housing price analysis chart'); return false;">Preview</a>
   <a href="https://github.com/Emmanuelarchie/Team-Research-and-Development-Project" target="_blank" rel="noopener">Code</a>
@@ -902,8 +920,14 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
 
           <article class="project-card">
             <h4>Ryffable</h4>
-            <p>Music platform for streaming and purchasing songs, designed to improve music discovery and listening experience.</p>
+            <p>A music platform that connects musicians with their fans, where artists share music, updates and exclusive content and fans stream for free.</p>
             <img class="project-media" src="images/Ryffable.jpeg" alt="Ryffable screenshot" loading="lazy" onclick="openMedia(this.src, this.alt)" />
+            <ul>
+              <li>I worked on the platform as a software engineer (Oct 2021 – Feb 2022). See Experience above for what I delivered.</li>
+              <li>Lets artists share their story, creative process and behind-the-scenes content directly with fans.</li>
+              <li>Serves musicians at every stage, from emerging artists to established acts.</li>
+              <li>Built around direct fan engagement, to help artists grow and keep a loyal fanbase.</li>
+            </ul>
             <div class="project-links">
               <a href="https://ryffable.biz" target="_blank" rel="noopener">Live</a>
             </div>
