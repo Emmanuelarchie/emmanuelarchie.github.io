@@ -3,7 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emmanuel Archibong | Portfolio</title>
+  <title>Emmanuel Archibong | Software Engineer &amp; AI/Data Portfolio</title>
+  <meta name="description" content="Emmanuel Archibong: software and computer engineer (M.Sc., University of Hertfordshire) building reliable products with AI, NLP and data. Projects, experience and contact details." />
+  <meta name="author" content="Emmanuel Archibong" />
+  <meta name="theme-color" content="#07090f" />
+  <link rel="canonical" href="https://emmanuelarchie.github.io/" />
+  <link rel="icon" href="images/profilepicture.jpeg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Emmanuel Archibong | Software Engineer &amp; AI/Data Portfolio" />
+  <meta property="og:description" content="Building reliable, user-centric products with software engineering, AI and data." />
+  <meta property="og:url" content="https://emmanuelarchie.github.io/" />
+  <meta property="og:image" content="https://emmanuelarchie.github.io/images/profilepicture.jpeg" />
+  <meta name="twitter:card" content="summary" />
   <style>
     :root {
       --bg: #07090f;
@@ -297,7 +308,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
 
     .experience-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: 22px;
       align-items: stretch;
     }
@@ -405,6 +416,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
     }
 
     .timeline h5,
+    .experience-main h5,
     .project-card h5 {
       margin: 0 0 8px;
       font-size: 1.15rem;
@@ -419,6 +431,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
     }
 
     .timeline ul,
+    .experience-main ul,
     .project-card ul {
       margin: 0;
       padding-left: 18px;
@@ -427,6 +440,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
     }
 
     .timeline li + li,
+    .experience-main li + li,
     .project-card li + li {
       margin-top: 8px;
     }
@@ -516,7 +530,19 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
       .section-head { flex-direction: column; align-items: flex-start; }
       .hero-left h2 { max-width: 100%; }
       .nav-links a, .chip-link, .button { width: auto; }
+      .brand-photo { width: 56px; height: 56px; }
+      .topbar-inner { padding: 12px 0; gap: 12px; }
+      .nav-links { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; }
+      .nav-links a { padding: 8px 12px; font-size: 0.88rem; white-space: nowrap; }
+      .outcome-stat { font-size: 1.6rem; }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+
+    section[id] { scroll-margin-top: 140px; }
     .media-modal {
   display: none;
   position: fixed;
@@ -610,9 +636,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
         <a href="#projects">Projects</a>
         <a href="#education">Education</a>
         <a href="#contact" class="highlight">Contact</a>
-         <a href="https://www.linkedin.com/in/emmanuel-archibong-alpha01/">
-    LinkedIn
-  </a>
+        <a href="https://www.linkedin.com/in/emmanuel-archibong-alpha01/" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
     </div>
   </header>
@@ -623,12 +647,11 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
         <div class="eyebrow">// product-minded engineering • quality at scale</div>
         <h2>Hi, I’m Emmanuel. I build and maintain <span class="accent">reliable</span>, user-centric products.</h2>
         <p class="summary">
-         I am a customer-centric product manager,software engineer and trainer. I build and maintain scalable products and design 
-          systems ensuring risk and quality considerations. I am a mass communicator passionate about data with expertise 
-          in transforming complex data into actionable insights that drive dynamic and innovative strategies. Building
-          technologies that solve real world problems, I champion quality assurance through thorough testing, code review, 
-          and post-sale/release validation. I want to challenge the tech industry, deliver on my promises and have fun 
-          while doing so.
+          I'm a customer-focused software engineer with a background in product delivery, sales and training. I build and
+          maintain scalable products, designing systems with risk and quality in mind. I'm passionate about data, turning
+          complex datasets into insights that drive better decisions, and I champion quality through thorough testing,
+          code review and post-release validation. I want to build technology that solves real-world problems, deliver
+          on my promises, and have fun doing it.
         </p>
         <div class="tags">
           <span class="tag">AWS</span>
@@ -662,7 +685,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
         </div>
             <div class="impact-card">
           <strong>100%</strong>
-          <p>Compliance with enviromental & waste polices.</p>
+          <p>Compliance with environmental and waste policies.</p>
         </div>
       </aside>
     </section>
@@ -721,7 +744,10 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
           <div>
             <div class="section-label">// roles, responsibilities, results</div>
             <h3>Experience</h3>
-          
+          </div>
+          <p class="muted">Recent roles, what I owned, and the results.</p>
+        </div>
+
         <div class="experience-grid">
           <article class="experience-card">
             <div class="experience-main">
@@ -729,7 +755,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
               <div class="meta">Telesales Specialist • Mar 2026 – Present</div>
               <ul>
                 <li>Generated £2500–£4,500 in daily revenue through the sale of mobile devices, broadband packages, and smart connectivity services for fortune
-                  500 companies such as Samsung,Apple and British Energy.</li>
+                  500 companies such as Samsung, Apple and British Energy.</li>
                 <li>Engaged with 10-15 prospects daily, investigating customer requirements ensuring timely follow up on leads, maintaining a conversion 
                   target of 120% for 6 consecutive months.</li>
                 <li>Processed 4–7 UK energy tariff switches daily, helping customers reduce energy costs.</li>
@@ -738,7 +764,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
                 <li>Applied Vodafone's core principles (take ownership, earn customer loyalty, set expectations, think forward) throughout the Vodafone campaign, maintaining a
                      compliant customer-focused and results-driven approach across all customer interactions.</li>
                 <li>Recorded 100% of call interactions in CRM systems, maintaining accurate customer follow-up pipelines.</li>
-                <li>Leveraged AI-assisted analysis tools to analyse personal sales performance against benchmarks , refining my communication, objection handling and conversion
+                <li>Leveraged AI-assisted analysis tools to analyse personal sales performance against benchmarks, refining my communication, objection handling and conversion
                      techniques which contributed to a 69% improvement in conversion performance.</li>
                 <li>Achieved 85–95% quality assurance scores in monitored calls by following compliance and service guidelines.</li>
               </ul>
@@ -811,13 +837,17 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
       <section class="section-shell" id="projects">
         <div class="section-head">
           <div>
+            <div class="section-label">// selected work</div>
             <h3>Projects</h3>
+          </div>
+          <p class="muted">Software, AI/NLP and data projects. Click an image to enlarge it.</p>
+        </div>
 
         <div class="projects-grid">
           <article class="project-card">
             <h4>Physio App</h4>
             <p>Java CLI application for clinic workflows, supporting actions such as patient addition, appointment booking and cancellation.</p>
-            <img class="project-media" src="images/PortfolioProject1.png" alt="Physio App screenshot" loading="lazy" />
+            <img class="project-media" src="images/PortfolioProject1.png" alt="Physio App screenshot" loading="lazy" onclick="openMedia(this.src, this.alt)" />
             <div class="project-links">
               <a href="https://github.com/Emmanuelarchie/PhysioClinic" target="_blank" rel="noopener">Code</a>
             </div>
@@ -826,7 +856,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
           <article class="project-card">
             <h4>Archphysio Application (Refactored)</h4>
             <p>Enhanced clinic application with an external interface and a rule-based AI assistant for bookings and referrals.</p>
-            <video class="project-media" autoplay loop muted playsinline controls>
+            <video class="project-media" autoplay loop muted playsinline controls preload="metadata" style="cursor:auto">
               <source src="images/PortfolioProject2.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
@@ -868,7 +898,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
           <article class="project-card">
             <h4>Ryffable</h4>
             <p>Music platform for streaming and purchasing songs, designed to improve music discovery and listening experience.</p>
-            <img class="project-media" src="images/Ryffable.jpeg" alt="Ryffable screenshot" loading="lazy" />
+            <img class="project-media" src="images/Ryffable.jpeg" alt="Ryffable screenshot" loading="lazy" onclick="openMedia(this.src, this.alt)" />
             <div class="project-links">
               <a href="https://ryffable.biz" target="_blank" rel="noopener">Live</a>
             </div>
@@ -892,8 +922,8 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
           </article>
           <article class="edu-card">
            <h4>Afe Babalola University</h4>
-            <p class="muted">M.Sc. Computer Engineering</p>
-            <p class="meta">Graduated Seotember 2023 • Nigeria</p>
+            <p class="muted">Bachelor's in Computer Engineering (incl. placement year at Toyota)</p>
+            <p class="meta">Graduated September 2023 • Nigeria</p>
            </article>
             <article class="edu-card">
            <h4>Aptech Education</h4>
@@ -906,6 +936,9 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
               <span class="chip">AWS Certified Developer</span>
               <span class="chip">Azure Fundamentals</span>
               <span class="chip">ScrumMaster</span>
+              <span class="chip">Data Protection</span>
+              <span class="chip">AI Governance</span>
+              <span class="chip">Power BI</span>
             </div>
           </article>
         </div>
@@ -932,7 +965,7 @@ background: radial-gradient(circle at center, rgba(59,130,246,0.25), transparent
             <h4>Links</h4>
             <div class="project-links">
               <a href="https://github.com/Emmanuelarchie" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/emmanuel-archibong-alpha01/" target="_blank" rel="noopener">LinkedIn</a>
             </div>
           </article>
         </div>
